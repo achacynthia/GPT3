@@ -1,0 +1,124 @@
+.gpt3__features {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-direction: row;
+  gap: 6.5rem;
+}
+
+.gpt3__features-heading {
+  flex: 0.95;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  text-align: left;
+
+  margin-right: 4rem;
+}
+
+.gpt3__features-heading h1 {
+  font-family: var(--font-family);
+  font-weight: 800;
+  font-size: clamp(2rem, 2.8vw, 2.6rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  max-width: 540px;
+  text-wrap: balance;
+}
+
+.gpt3__features-heading p {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--color-subtext);
+
+  margin-top: 2rem;
+}
+
+.gpt3__features-list {
+  flex: 1.35;
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 2.8rem;
+}
+
+.gpt3__features-list .gpt3__features-container {
+  margin: 0;
+  width: 100%;
+  padding: 0;
+}
+
+@media screen and (max-width: 990px) {
+  .gpt3__features {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .gpt3__features-heading {
+    margin: 0;
+  }
+
+  .gpt3__features-heading h1 {
+    max-width: 100%;
+  }
+
+  .gpt3__features-heading p {
+    margin-top: 1.1rem;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .gpt3__features-list {
+    width: 100%;
+    gap: 0.3rem;
+  }
+
+  .gpt3__features-list .gpt3__features-container,
+  .gpt3__features-list .gpt3__features-container:hover {
+    padding: 0.65rem 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    transform: none;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .gpt3__features-heading h1 {
+    font-size: 1.8rem;
+    line-height: 1.28;
+  }
+
+  .gpt3__features-heading p {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+
+  .gpt3__features-list .gpt3__features-container {
+    padding: 0.45rem 0;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .gpt3__features {
+    gap: 1.2rem;
+  }
+
+  .gpt3__features-heading h1 {
+    font-size: 1.55rem;
+    line-height: 1.25;
+  }
+
+  .gpt3__features-heading p {
+    font-size: 0.82rem;
+  }
+}

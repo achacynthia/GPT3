@@ -1,0 +1,82 @@
+.gpt3__blog {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+.gpt3__blog-heading {
+	width: 100%;
+	margin-bottom: 5rem;
+}
+
+.gpt3__blog-heading h1 {
+	font-family: var(--font-family);
+	font-weight: 800;
+	font-size: clamp(2rem, 4vw, 3.8rem);
+	line-height: 1.2;
+	letter-spacing: -0.03em;
+	max-width: 720px;
+}
+
+.gpt3__blog-container {
+	display: grid;
+	grid-template-columns: 1fr 1.35fr;
+	gap: 2rem;
+	align-items: stretch;
+}
+
+.gpt3__blog-container_groupA {
+	height: 100%;
+}
+
+.gpt3__blog-container_groupB {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 2rem;
+}
+
+@media screen and (max-width: 1000px) {
+	.gpt3__blog-container {
+		grid-template-columns: 1fr;
+		gap: 1.5rem;
+	}
+
+	.gpt3__blog-container_groupA {
+		height: auto;
+	}
+
+	.gpt3__blog-container_groupB {
+		gap: 1.5rem;
+	}
+}
+
+@media screen and (max-width: 700px) {
+	.gpt3__blog-heading {
+		margin-bottom: 3rem;
+	}
+
+	.gpt3__blog-heading h1 {
+		font-size: 1.85rem;
+		line-height: 1.25;
+	}
+
+	.gpt3__blog-container_groupB {
+		grid-template-columns: 1fr;
+		gap: 1rem;
+	}
+}
+
+@media screen and (max-width: 550px) {
+	.gpt3__blog-heading {
+		margin-bottom: 2rem;
+	}
+
+	.gpt3__blog-heading h1 {
+		font-size: 1.6rem;
+		line-height: 1.25;
+	}
+
+	.gpt3__blog-container {
+		gap: 1rem;
+	}
+}
